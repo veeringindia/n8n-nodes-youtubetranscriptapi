@@ -1,4 +1,4 @@
-# n8n-nodes-youtubetranscriptapi
+# @veeringindia/n8n-nodes-youtubetranscriptapi
 
 n8n nodes for [YouTubeTranscriptAPI](https://youtubetranscriptapi.com/?ref=n8n-node): get the transcript of any public YouTube video, search YouTube, list a channel's or playlist's videos, and start a workflow when a channel posts a new video.
 
@@ -11,7 +11,7 @@ It's a hosted API, so it works from n8n Cloud and from self-hosted n8n on any se
 Follow the [community nodes installation guide](https://docs.n8n.io/integrations/community-nodes/installation/) in the n8n docs. The package name is:
 
 ```
-n8n-nodes-youtubetranscriptapi
+@veeringindia/n8n-nodes-youtubetranscriptapi
 ```
 
 ## Credentials

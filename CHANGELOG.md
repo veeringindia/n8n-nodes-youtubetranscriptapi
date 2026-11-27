@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.1
+
+- Published from GitHub Actions with npm provenance.
+- Package renamed to `@veeringindia/n8n-nodes-youtubetranscriptapi` (npm refused the unscoped name as too close to another package).
+
 ## 0.1.0
 
 First release.

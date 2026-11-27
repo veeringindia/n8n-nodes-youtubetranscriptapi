@@ -1,5 +1,5 @@
 {
-	"node": "n8n-nodes-youtubetranscriptapi.youTubeTranscriptApi",
+	"node": "@veeringindia/n8n-nodes-youtubetranscriptapi.youTubeTranscriptApi",
 	"nodeVersion": "1.0",
 	"codexVersion": "1.0",
 	"categories": ["Marketing & Content", "Development"],
