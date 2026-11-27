@@ -1,0 +1,18 @@
+{
+	"node": "n8n-nodes-youtubetranscriptapi.youTubeTranscriptApi",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Marketing & Content", "Development"],
+	"resources": {
+		"credentialDocumentation": [
+			{
+				"url": "https://github.com/veeringindia/n8n-nodes-youtubetranscriptapi?tab=readme-ov-file#credentials"
+			}
+		],
+		"primaryDocumentation": [
+			{
+				"url": "https://github.com/veeringindia/n8n-nodes-youtubetranscriptapi?tab=readme-ov-file"
+			}
+		]
+	}
+}
